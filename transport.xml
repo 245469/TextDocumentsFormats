@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transports>
+    <transport type="car" fuel="gasoline">
+        <brand>Toyota</brand>
+        <model>Corolla</model>
+        <maxSpeed>180 km/h</maxSpeed>
+        <capacity>5</capacity>
+    </transport>
+    <transport type="bike" fuel="none">
+        <brand>Giant</brand>
+        <model>Escape 3</model>
+        <maxSpeed>25 km/h</maxSpeed>
+        <capacity>1</capacity>
+    </transport>
+    <transport type="bus" fuel="diesel">
+        <brand>Mercedes</brand>
+        <model>Citaro</model>
+        <maxSpeed>100 km/h</maxSpeed>
+        <capacity>50</capacity>
+    </transport>
+</transports>

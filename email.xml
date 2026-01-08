@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emails>
+    <email>
+        <sender>jan.kowalski@example.com</sender>
+        <recipient>anna.nowak@example.com</recipient>
+        <subject>Spotkanie w sprawie projektu</subject>
+        <body>
+            Hej Tomek,
+            Przypominam o naszym spotkaniu w sprawie projektu jutro o 10:00.
+            Pozdrawiam,
+            Jan
+        </body>
+    </email>
+</emails>

@@ -1,0 +1,13 @@
+{
+    "passengerName": "Jan Kowalski",
+    "trainNumber": "IC 5320",
+    "departureStation": "Warszawa Centralna",
+    "arrivalStation": "Kraków Główny",
+    "departureDate": "2025-01-15",
+    "departureTime": "08:45",
+    "seatNumber": 32,
+    "carriage": 5,
+    "price": 79.99,
+    "isReturnTicket": false,
+    "class": "2nd"
+}
